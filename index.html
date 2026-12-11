@@ -973,5 +973,16 @@ function loop(now){
 
 requestAnimationFrame(loop);
 </script>
+  
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .then(() => console.log("Game ready offline!"))
+      .catch(error => console.log(error));
+  });
+}
+</script>
+
 </body>
 </html>
