@@ -1,0 +1,13 @@
+
+{
+  "id": "./",
+  "name": "STICK ZOMBIE APOCALYPSE",
+  "short_name": "STICK ZOMBIE",
+  "description": "Zombie survival action game",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#111111",
+  "theme_color": "#111111"
+}
